@@ -28,17 +28,17 @@ classifiers = [
 ]
 dependencies = [
     "crossenv == 1.6.2",
-    "httpx == 0.28.1",
+    "httpx == 0.29.0",
     "Jinja2 == 3.1.6",
     "jsonschema == 4.26.0",
-    "packaging == 26.3",
-    "PyYAML == 6.0.3",
+    "packaging == 26.4",
+    "PyYAML == 6.0.4",
     "wheel == 0.48.0",
 ]
 
 [dependency-groups]
 pre-commit = [
-    "pre-commit == 4.6.2",
+    "pre-commit == 4.7.0",
 ]
 
 dev = [
